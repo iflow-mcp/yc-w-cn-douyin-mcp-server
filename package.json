@@ -1,10 +1,10 @@
 {
-  "name": "@yc-w-cn/douyin-mcp-server",
+  "name": "@iflow-mcp/yc-w-cn-douyin-mcp-server",
   "version": "1.0.4",
   "description": "抖音视频解析与下载工具，支持 MCP 协议",
   "main": "dist/index.js",
   "bin": {
-    "douyin-mcp-server": "dist/index.js"
+    "iflow-mcp_yc-w-cn-douyin-mcp-server": "dist/index.js"
   },
   "type": "module",
   "scripts": {
